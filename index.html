@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Relatorio SEO - perfettoreproducao.com.br</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 24px}
+.brand-bar{height:5px;background:linear-gradient(90deg,#0f766e,#2563eb,#7c3aed);border-radius:4px;margin-bottom:32px}
+header{margin-bottom:28px}
+header h1{font-size:28px;font-weight:800;color:#0f172a;margin-bottom:6px}
+header .sub{font-size:14px;color:#64748b;margin-bottom:14px}
+.info-row{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:#475569}
+.info-row b{color:#0f172a}
+.info-row a{color:#2563eb;text-decoration:none}
+.niche-banner{background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;border-radius:12px;padding:24px 28px;margin-bottom:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;box-shadow:0 4px 12px rgba(124,58,237,.18)}
+.niche-banner .niche-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1px;opacity:.85;margin-bottom:6px}
+.niche-banner .niche-val{font-size:38px;font-weight:800;line-height:1}
+.niche-banner .niche-sub{font-size:13px;opacity:.9;margin-top:4px}
+.niche-banner .niche-icon{font-size:48px;opacity:.4;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-left:4px solid transparent}
+.card.c1{border-left-color:#2563eb}.card.c2{border-left-color:#0f766e}
+.card.c3{border-left-color:#f97316}.card.c4{border-left-color:#7c3aed}
+.card .label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;color:#64748b;margin-bottom:4px}
+.card .val{font-size:28px;font-weight:800;color:#0f172a}
+.card .val.teal{color:#0f766e}.card .val.orange{color:#f97316}.card .val.purple{color:#7c3aed}
+section{margin-bottom:28px}
+section h2{font-size:17px;font-weight:700;color:#0f172a;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+.brief-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;background:#fff;border-radius:10px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.brief-grid .lab{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:#64748b;font-weight:600;padding-top:8px}
+.brief-grid .val{font-size:14px;color:#1e293b;padding-bottom:8px;border-bottom:1px solid #f1f5f9}
+.brief-grid .lab:last-of-type,.brief-grid .val:last-of-type{border:none}
+.persona-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.persona-card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-top:4px solid #7c3aed}
+.persona-card h3{font-size:15px;font-weight:800;color:#0f172a;margin-bottom:10px}
+.persona-card .pl{font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:#7c3aed;font-weight:700;margin-top:10px;margin-bottom:2px}
+.persona-card .pv{font-size:13px;color:#334155;line-height:1.5}
+.canais-table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04);margin-top:8px}
+.canais-table thead th{background:#f1f5f9;color:#475569;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.5px;padding:12px 14px;text-align:left}
+.canais-table thead th.c{text-align:center}
+.canais-table tbody td{padding:10px 14px;border-top:1px solid #f1f5f9;color:#334155;vertical-align:middle}
+.canais-table tbody td.c{text-align:center}
+.canais-table tbody tr:hover{background:#f8fafc}
+.lv-Alta,.lv-Alto{display:inline-block;background:rgba(16,185,129,.14);color:#047857;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;min-width:62px;text-align:center}
+.lv-Media,.lv-Medio{display:inline-block;background:rgba(245,158,11,.14);color:#a16207;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;min-width:62px;text-align:center}
+.lv-Baixa,.lv-Baixo{display:inline-block;background:rgba(220,38,38,.10);color:#b91c1c;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;min-width:62px;text-align:center}
+.canal-name{font-weight:700;color:#0f172a}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+thead th{background:#f1f5f9;color:#475569;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.5px;padding:12px 14px;text-align:left}
+thead th.r{text-align:right}thead th.c{text-align:center}
+tbody td{padding:10px 14px;border-top:1px solid #f1f5f9;color:#334155}
+tbody td.r{text-align:right;font-variant-numeric:tabular-nums}tbody td.c{text-align:center}
+tbody tr:hover{background:#f8fafc}
+.vol-high{color:#0f766e;font-weight:700}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
+.tag.topo{background:rgba(2,132,199,.12);color:#0369a1}
+.tag.fundo{background:rgba(220,38,38,.10);color:#b91c1c}
+.tag.local{background:rgba(15,118,110,.12);color:#0f766e}
+.pos-top{color:#0f766e;font-weight:700}
+.pos-mid{color:#f97316;font-weight:700}
+.pos-low{color:#dc2626;font-weight:700}
+.pos-na{color:#94a3b8}
+.comp-section{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}
+.comp-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.04);border-left:4px solid #7c3aed}
+.comp-card .ck{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:#7c3aed;font-weight:700;margin-bottom:2px}
+.comp-card .kw{font-size:18px;font-weight:800;color:#0f172a;margin-bottom:2px}
+.comp-card .vol{font-size:12px;color:#64748b;margin-bottom:12px}
+.comp-card ol{padding-left:18px;margin:0}
+.comp-card li{padding:8px 0;border-bottom:1px solid #f1f5f9}
+.comp-card li:last-child{border-bottom:none}
+.comp-card li b{color:#0f172a;font-size:14px}
+.comp-card li a{color:#2563eb;text-decoration:none;font-size:12px;display:block;margin-top:2px;word-break:break-all}
+.comp-card li .title{color:#475569;font-size:12px;margin-top:4px;line-height:1.4}
+.meta-tag{display:inline-block;padding:3px 10px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:600;border-radius:6px;margin-left:8px}
+.tr-table{margin-top:6px}
+.tr-table .role-cli{background:#eff6ff;font-weight:700;color:#0f172a}
+.tr-table .num{font-variant-numeric:tabular-nums;text-align:right}
+.tr-table .grow-up{color:#16a34a;font-weight:700}
+.tr-table .grow-down{color:#dc2626;font-weight:700}
+.tr-table .grow-na{color:#94a3b8}
+.tr-table th.sub{background:#e2e8f0;color:#334155;font-size:10px}
+.tr-legend{font-size:12px;color:#64748b;margin-top:6px;margin-bottom:6px}
+.tr-legend b{color:#0f172a}
+.perfil-tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.3px}
+.perfil-tag.perf-esp{background:rgba(34,197,94,.14);color:#15803d}
+.perfil-tag.perf-gen{background:rgba(245,158,11,.14);color:#a16207}
+footer{text-align:center;margin-top:32px;padding-top:20px;border-top:1px solid #e2e8f0;font-size:12px;color:#94a3b8}
+@media(max-width:760px){.cards{grid-template-columns:1fr 1fr}.brief-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand-bar"></div>
+  <header>
+    <h1>Relatorio de Potencial SEO</h1>
+    <div class="sub">Clínica especializada em reprodução humana assistida, oferecendo tratamentos para infertilidade feminina e masculina, casais homoafetivos e produção independente, além de exames e procedimentos relacionados à fertilidade. &middot; Escopo Local &middot; goiania</div>
+    <div class="info-row">
+      <span>Cliente: <b><a href="https://perfettoreproducao.com.br/" target="_blank" rel="noopener">perfettoreproducao.com.br</a></b></span>
+      <span>Base: <b>Brasil (br)</b></span>
+      <span>Termos: <b>7</b></span>
+      <span>Volume total: <b>1.850</b> /mes</span>
+      <span>Data: <b>09/06/2026</b></span>
+    </div>
+  </header>
+
+  <div class="niche-banner">
+    <div>
+      <div class="niche-label">Volume Mensal Total do Nicho</div>
+      <div class="niche-val">1.850</div>
+      <div class="niche-sub">somando todas as 7 palavras analisadas</div>
+    </div>
+    <div class="niche-icon">7</div>
+  </div>
+
+  <div class="cards">
+    <div class="card c1"><div class="label">Palavras analisadas</div><div class="val">7</div></div>
+    <div class="card c2"><div class="label">Top 3 keywords</div><div class="val teal">1.660</div></div>
+    <div class="card c3"><div class="label">Maior volume</div><div class="val orange">590</div></div>
+    <div class="card c4"><div class="label">Cidades alvo</div><div class="val purple">1</div></div>
+  </div>
+
+  <section>
+    <h2>Briefing do Negocio</h2>
+    <div class="brief-grid">
+      <div class="lab">Nicho</div><div class="val">Clínica especializada em reprodução humana assistida, oferecendo tratamentos para infertilidade feminina e masculina, casais homoafetivos e produção independente, além de exames e procedimentos relacionados à fertilidade.</div>
+      <div class="lab">Público alvo</div><div class="val">Casais, famílias e indivíduos que buscam realizar o sonho de ter filhos, enfrentam desafios de infertilidade ou desejam preservar sua fertilidade.</div>
+      <div class="lab">Exemplo de Audiência (lista direta de alvos)</div><div class="val">Casais inférteis, mulheres com infertilidade, homens com infertilidade, casais homoafetivos, pessoas solteiras, médicos parceiros, profissionais da saúde, pacientes em tratamento, pessoas buscando preservação da fertilidade.</div>
+      <div class="lab">B2B ou B2C</div><div class="val">B2C</div>
+      <div class="lab">Local ou Nacional</div><div class="val">Local</div>
+      <div class="lab">Serviço, Digital, Ecommerce</div><div class="val">Servico</div>
+      <div class="lab">Modelo de Produto</div><div class="val">Servico -> Consultoria / assessoria</div>
+      <div class="lab">Dores que resolve</div><div class="val">Dificuldade em conceber um filho, infertilidade feminina, infertilidade masculina, desejo de ter filhos para casais homoafetivos, desejo de produção independente, necessidade de preservar a fertilidade, busca por apoio emocional durante o tratamento, falta de informação sobre reprodução assistida.</div>
+      <div class="lab">Ferramenta/SaaS</div><div class="val">Nao</div>
+      <div class="lab">Curso</div><div class="val">Nao</div>
+      <div class="lab">AI</div><div class="val">Nao</div>
+      <div class="lab">Nicho principal (máximo 3 palavras)</div><div class="val">Reprodução humana assistida</div>
+      <div class="lab">Nicho secundário (2 palavras)</div><div class="val">Clínica fertilidade</div>
+      <div class="lab">Defina 2 palavras para SEO</div><div class="val">reprodução humana, clínica fertilidade</div>
+      <div class="lab">Cidades</div><div class="val">goiania</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publico-alvo &mdash; Personas <span class="meta-tag">Analise estrategica</span></h2>
+    <div class="persona-grid">
+      <div class="persona-card"><h3>Casal Sonhador</h3><div class="pl">Idade / Perfil</div><div class="pv">30 a 45 anos. Casal com estabilidade financeira e emocional, buscando ativamente soluções para a infertilidade.</div><div class="pl">Motivacoes</div><div class="pv">Desejam realizar o sonho de ter filhos e buscam uma clínica que ofereça suporte médico e emocional, com foco na segurança e sucesso do tratamento.</div><div class="pl">Onde busca informacao</div><div class="pv">Pesquisas online (Google), grupos de apoio em redes sociais, indicações de amigos/médicos, blogs especializados.</div></div>
+      <div class="persona-card"><h3>Mulher Independente</h3><div class="pl">Idade / Perfil</div><div class="pv">35 a 48 anos. Mulher com carreira consolidada, que priorizou a vida profissional e agora deseja a maternidade.</div><div class="pl">Motivacoes</div><div class="pv">Busca preservar sua fertilidade ou realizar produção independente, valorizando a expertise médica, a discrição e a flexibilidade da clínica.</div><div class="pl">Onde busca informacao</div><div class="pv">Artigos científicos, sites de clínicas de reprodução, fóruns online, redes sociais (Instagram, Facebook).</div></div>
+      <div class="persona-card"><h3>Casal Homoafetivo</h3><div class="pl">Idade / Perfil</div><div class="pv">28 a 40 anos. Casal que busca construir uma família, enfrentando desafios específicos para a concepção.</div><div class="pl">Motivacoes</div><div class="pv">Procuram uma clínica inclusiva e experiente em tratamentos para casais homoafetivos, com acolhimento e clareza sobre os processos.</div><div class="pl">Onde busca informacao</div><div class="pv">Comunidades LGBTQIA+ online, redes sociais, blogs e sites especializados em parentalidade homoafetiva, indicações.</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projecao de Potencial por Canal de Marketing <span class="meta-tag">Analise estrategica</span></h2>
+    <table class="canais-table">
+      <thead><tr><th>Canal de Marketing</th><th class="c">Conversao</th><th class="c">Velocidade de Retorno</th><th class="c">Custo / Esforco</th><th>Justificativa Estrategica</th></tr></thead>
+      <tbody>
+        <tr><td><span class="canal-name">SEO Local / Google Meu Negócio</span></td><td class="c"><span class="lv-Alta">Alta</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Baixo">Baixo</span></td><td>Essencial para o Casal Sonhador e Mulher Independente que buscam clínicas na região, com alta intenção de agendamento.</td></tr>
+        <tr><td><span class="canal-name">Trafego Pago (Google Ads)</span></td><td class="c"><span class="lv-Alta">Alta</span></td><td class="c"><span class="lv-Alta">Alta</span></td><td class="c"><span class="lv-Alto">Alto</span></td><td>Atrai Casal Sonhador e Mulher Independente com alta intenção de busca por tratamentos específicos, gerando leads qualificados rapidamente.</td></tr>
+        <tr><td><span class="canal-name">Trafego Pago (Meta Ads - Facebook/Instagram)</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Medio">Médio</span></td><td>Permite segmentação detalhada para Casal Sonhador, Mulher Independente e Casal Homoafetivo, alcançando-os onde já buscam informações e apoio.</td></tr>
+        <tr><td><span class="canal-name">Instagram (Orgânico e Conteúdo)</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Baixo">Baixo</span></td><td>Cria conexão emocional com todas as personas, especialmente Casal Homoafetivo e Mulher Independente, através de histórias de sucesso e conteúdo informativo.</td></tr>
+        <tr><td><span class="canal-name">WhatsApp Business</span></td><td class="c"><span class="lv-Alta">Alta</span></td><td class="c"><span class="lv-Alta">Alta</span></td><td class="c"><span class="lv-Baixo">Baixo</span></td><td>Oferece um canal direto e pessoal para todas as personas tirarem dúvidas e agendarem consultas, atendendo à necessidade de apoio e informação.</td></tr>
+        <tr><td><span class="canal-name">Marketing de Conteúdo (Blog/YouTube)</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Baixa">Baixa</span></td><td class="c"><span class="lv-Medio">Médio</span></td><td>Educa e engaja todas as personas, especialmente Mulher Independente e Casal Homoafetivo, construindo autoridade e confiança a longo prazo.</td></tr>
+        <tr><td><span class="canal-name">Indicação / Parcerias Médicas</span></td><td class="c"><span class="lv-Alta">Alta</span></td><td class="c"><span class="lv-Media">Média</span></td><td class="c"><span class="lv-Baixo">Baixo</span></td><td>Gera leads altamente qualificados, pois a confiança de um profissional de saúde é crucial para o Casal Sonhador e Mulher Independente.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Palavras-Chave &mdash; 7 termos (ordenado por volume) <span class="meta-tag">DataForSEO &middot; Google Ads</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Palavra-chave</th><th class="c">Funil</th>
+          <th class="r">Volume Medio /mes</th><th class="c">Posicao Google</th>
+        </tr>
+      </thead>
+      <tbody>
+<tr><td>1</td><td>clinica goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">590</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>2</td><td>clinicas goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">590</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>3</td><td>clinica em goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">480</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>4</td><td>exames goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">90</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>5</td><td>reproducao humana goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">70</td><td class="c"><span class="pos-mid">#9</span></td></tr>
+<tr><td>6</td><td>exames em goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">20</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>7</td><td>fertilidade goiania</td><td class="c"><span class="tag local">local</span></td><td class="r vol-high">10</td><td class="c"><span class="pos-mid">#5</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Empresas no Top 3 &mdash; Top 2 Palavras de Maior Volume <span class="meta-tag">SERP DataForSEO</span></h2>
+    <div class="comp-section">
+<div class="comp-card"><div class="ck">Palavra-chave</div><div class="kw">clinica goiania</div><div class="vol">590 pesquisas/mes</div><ol><li><b>#4 &middot; goianiaclinica.com.br</b><a href="https://www.goianiaclinica.com.br/" target="_blank" rel="noopener">https://www.goianiaclinica.com.br/</a><div class="title">Goiânia Clínica - Home</div></li><li><b>#5 &middot; clinicagoiana.med.br</b><a href="https://clinicagoiana.med.br/" target="_blank" rel="noopener">https://clinicagoiana.med.br/</a><div class="title">Clinica Goiana de Diagnósticos</div></li><li><b>#6 &middot; clinicavittagoiania.com.br</b><a href="https://clinicavittagoiania.com.br/" target="_blank" rel="noopener">https://clinicavittagoiania.com.br/</a><div class="title">Clínica Vittá Goiânia: Clínica Popular em Goiânia, Consultas ...</div></li></ol></div>
+<div class="comp-card"><div class="ck">Palavra-chave</div><div class="kw">exames goiania</div><div class="vol">90 pesquisas/mes</div><ol><li><b>#4 &middot; saude.goiania.go.gov.br</b><a href="https://saude.goiania.go.gov.br/" target="_blank" rel="noopener">https://saude.goiania.go.gov.br/</a><div class="title">Secretaria Municipal de Saúde: Página Inicial</div></li><li><b>#5 &middot; atalaia.com.br</b><a href="https://atalaia.com.br/" target="_blank" rel="noopener">https://atalaia.com.br/</a><div class="title">Atalaia | Laboratório de Exames</div></li><li><b>#6 &middot; padrao.com.br</b><a href="https://www.padrao.com.br/exames" target="_blank" rel="noopener">https://www.padrao.com.br/exames</a><div class="title">Exames em Goiânia e Região</div></li></ol></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cliente vs Concorrentes &mdash; Trafego SEO <span class="meta-tag">Semrush Organic Overview</span></h2>
+    <div class="tr-legend"><b>SEO</b> = trafego de termos genericos (non-branded, o que importa para crescer). <b>Marca</b> = pesquisas pelo nome da empresa (branded). <b>Perfil</b>: Especialista (foco unico no nicho do cliente) ou Generalista (varios produtos). Comparativo 2026 vs 2025.</div>
+    <table class="tr-table">
+      <thead>
+        <tr>
+          <th>Tipo</th>
+          <th>Dominio</th>
+          <th class="c">Perfil</th>
+          <th class="c">SEO 2026</th>
+          <th class="c">SEO 2025</th>
+          <th class="c">Marca 2026</th>
+          <th class="c">Marca 2025</th>
+          <th class="c">Cresc. SEO</th>
+        </tr>
+      </thead>
+      <tbody>
+<tr class="role-cli"><td>Cliente</td><td><b>perfettoreproducao.com.br</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>219</b></td><td class="num" style="color:#64748b">172</td><td class="num">176</td><td class="num" style="color:#64748b">736</td><td class="num grow-up">+27.3%</td></tr><tr class=""><td>Concorrente</td><td><b>humanamedicinareprodutiva.com.br</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>628</b></td><td class="num" style="color:#64748b">362</td><td class="num">0</td><td class="num" style="color:#64748b">384</td><td class="num grow-up">+73.5%</td></tr><tr class=""><td>Concorrente</td><td><b>fertilereproducaohumana.com.br</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>130</b></td><td class="num" style="color:#64748b">98</td><td class="num">0</td><td class="num" style="color:#64748b">168</td><td class="num grow-up">+32.7%</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>Gerado automaticamente &middot; 09/06/2026 &middot; perfettoreproducao.com.br</footer>
+</div>
+</body>
+</html>
